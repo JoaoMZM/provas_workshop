@@ -1,0 +1,42 @@
+name: project
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  audioplayers: ^6.7.1
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.2.1
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+  - assets/
+  - assets/app_icon/
+  - assets/audios/
+  - assets/data/
+  - assets/fonts/
+  - assets/images/
+  - assets/samples/
+  - assets/icons/
+  fonts:
+    - family: party
+      fonts:
+        - asset: assets/fonts/Party LET Plain.ttf
